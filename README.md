@@ -1,6 +1,17 @@
 <h1 align="center">Hi 👋, I'm Yuval Omesi</h1>
 <h3 align="center">DevOps Engineer | Linux, Docker, Terraform, Kubernetes, Cloud & more</h3>
 
+<p align="center">
+  <img src="https://demolab.com
+    ?font=Fira+Code
+    &size=22
+    &color=39D353
+    &center=true
+    &width=650
+    &lines=DevOps+Engineer;Cloud+%26+Infrastructure+Automation;Terraform+%7C+AWS+%7C+Kubernetes+%7C+Jenkins+%26+more" 
+  alt="Typing Effect" />
+</p>
+
 - 🔭 I’m currently working on my **graduation projects (Terraform + AWS & Kubernetes + Git)**
 
 - 🎓 Finished a CI/CD project using **Jenkins, Docker, and Git** [Jenkins | Docker | git](https://github.com/YuvalOmesi/Final-Git-Docker-Jenkins-Project-Test.git)
