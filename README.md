@@ -1,16 +1,7 @@
 <h1 align="center">Hi 👋, I'm Yuval Omesi</h1>
 <h3 align="center">DevOps Engineer | Linux, Docker, Terraform, Kubernetes, Cloud & more</h3>
 
-<p align="center">
-  <img src="https://demolab.com
-    ?font=Fira+Code
-    &size=22
-    &color=39D353
-    &center=true
-    &width=650
-    &lines=DevOps+Engineer;Cloud+and+Infrastructure+Automation;Terraform,+AWS,+Kubernetes,+Jenkins+and+more" 
-  alt="Typing Effect" />
-</p>
+<h3 align="center">🧑‍💻 DevOps Engineer | Cloud & Infrastructure Automation | Terraform, AWS, Kubernetes, Jenkins & more</h3>
 
 
 - 🔭 I’m currently working on my **graduation projects (Terraform + AWS & Kubernetes + Git)**
