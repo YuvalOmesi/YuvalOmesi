@@ -8,9 +8,10 @@
     &color=39D353
     &center=true
     &width=650
-    &lines=DevOps+Engineer;Cloud+%26+Infrastructure+Automation;Terraform+%7C+AWS+%7C+Kubernetes+%7C+Jenkins+%26+more" 
+    &lines=DevOps+Engineer;Cloud+and+Infrastructure+Automation;Terraform,+AWS,+Kubernetes,+Jenkins+and+more" 
   alt="Typing Effect" />
 </p>
+
 
 - 🔭 I’m currently working on my **graduation projects (Terraform + AWS & Kubernetes + Git)**
 
