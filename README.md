@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Yuval Omesi</h1>
-<h3 align="center">DevOps Engineer | Linux, Docker, Terraform, Kubernetes, Cloud & more</h3>
+##<h3 align="center">DevOps Engineer | Linux, Docker, Terraform, Kubernetes, Cloud & more</h3>
 
-<h3 align="center">🧑‍💻 DevOps Engineer | Cloud & Infrastructure Automation | Terraform, AWS, Kubernetes, Jenkins & more</h3>
+<h3 align="center">DevOps Engineer | Cloud & Infrastructure Automation | Terraform, AWS, Kubernetes, Jenkins & more</h3>
 
 
 - 🔭 I’m currently working on my **graduation projects (Terraform + AWS & Kubernetes + Git)**
